@@ -8,3 +8,5 @@ After you cloned the repository, there are several files you want to touch.
 * Update `composer.json`:
     * Beside `name`, `description`, etc. also update the namespace for the PSR-4 autoloader.
 * Update namespace in forme `wordpress-base-plugin.php` file and in `app/`
+
+*Don't forget to `composer update` if you change the namespace.*
